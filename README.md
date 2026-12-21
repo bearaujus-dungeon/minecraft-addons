@@ -29,6 +29,6 @@ If the night won’t skip, choose **Multiplayer Sleep**. If the count looks wron
 
 ## Other requests
 
-[Downloads and installation](https://minecraft.bearaujus.com/mods) · [Permissions and licensing](LICENSE.md) · [Contact](CONTACT.md) · [Contribute to the guides](CONTRIBUTING.md)
+[Downloads and installation](https://minecraft.bearaujus.com/mods) · [Permissions and licensing](PERMISSIONS.md) · [Contact](CONTACT.md) · [Contribute to the guides](CONTRIBUTING.md)
 
 For private requests, email [modrinth@bearaujus.com](mailto:modrinth@bearaujus.com).

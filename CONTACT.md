@@ -11,7 +11,7 @@ GitHub issues are public. [Check existing reports](https://github.com/bearaujus-
 Email **[modrinth@bearaujus.com](mailto:modrinth@bearaujus.com)** for permissions, licensing, takedowns or other private matters. You don’t need a GitHub account to send email.
 
 - **Modpack, launcher or server pack** — tell us which mod, where you plan to use it and whether players will download it from Modrinth or receive a bundled copy.
-- **Other permissions** — describe the material and your intended use. Include a public project link when available. A request alone does not grant permission. [Read the license](LICENSE.md).
+- **Other permissions** — describe the material and your intended use. Include a public project link when available. A request alone does not grant permission. [Check the permission guide](PERMISSIONS.md).
 - **Takedowns** — identify the material and the public URL where it appears. Leave personal documents out of your first message.
 - **Security or privacy problems** — follow the [private reporting instructions](SECURITY.md).
 
