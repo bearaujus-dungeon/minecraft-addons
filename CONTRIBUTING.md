@@ -9,7 +9,7 @@ Welcome contributions:
 - reproducible test cases
 - feature ideas
 - documentation corrections for this public support repo
-- permission and licensing questions
+- suggestions to improve issue forms
 
 Not accepted here:
 
@@ -20,9 +20,11 @@ Not accepted here:
 - decompiled code
 - reuploaded addon files
 
-## Issue Quality
+## Report a problem or request a feature
 
-Good issues include exact versions, logs, reproduction steps, and a small test case. Vague reports may be closed or converted into questions until enough information is available.
+[Choose the right form](README.md). For a bug, tell us how to reproduce it and [find your exact versions](SUPPORT.md#find-your-versions). For a feature, describe what you want to do. Check [existing issues](https://github.com/bearaujus-dungeon/minecraft-addons/issues?q=is%3Aissue) before opening a new one.
+
+For a permission or licensing request, use [private contact](CONTACT.md). Report security or privacy problems through the [security policy](SECURITY.md).
 
 ## Feedback License
 

@@ -1,69 +1,70 @@
-name: Compatibility report
-description: Report compatibility with a Minecraft version, loader, mod, data pack, or server setup.
-title: "[Compatibility]: "
+name: Report a compatibility problem
+description: Something changes when you switch Minecraft versions or combine mods.
 labels: ["compatibility", "needs-triage"]
 body:
-  - type: input
-    id: addon
+  - type: markdown
     attributes:
-      label: Addon name and version
-      placeholder: Example Addon 0.1.0
-    validations:
-      required: true
-  - type: input
-    id: minecraft_version
-    attributes:
-      label: Minecraft Java version tested
-      placeholder: 26.1.2
-    validations:
-      required: true
+      value: |
+        **Example title** · Player Dimensions labels disappear when I enable another player list mod
+
+        This is public. Keep personal details, private coordinates and tokens out of your report. [Report security issues privately](https://github.com/bearaujus-dungeon/minecraft-addons/blob/main/SECURITY.md).
   - type: dropdown
-    id: result
+    id: mod
     attributes:
-      label: Result
+      label: Which mod?
       options:
-        - Works
-        - Partially works
-        - Broken
-        - Not sure
+        - Player Dimensions
+        - Death Coordinates
+        - Multiplayer Sleep
+        - Sleep Progress
+        - Not sure or more than one mod
     validations:
       required: true
   - type: dropdown
     id: environment
     attributes:
-      label: Environment
+      label: Where does it happen?
       options:
-        - Client-side
-        - Server-side
-        - Client and server
-        - Singleplayer integrated server
+        - Playing solo
+        - Hosting a LAN world
+        - Running a dedicated server
+        - Joining a server or LAN world
+        - Starting Minecraft or unsure
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Minecraft and mod versions
+      description: Give the exact versions you can see. Write unknown for anything you cannot check.
+      placeholder: Minecraft 26.4.1, Sleep Progress 1.0.0+26.4
+    validations:
+      required: true
+  - type: input
+    id: fabric
+    attributes:
+      label: Fabric Loader and Fabric API versions
+      description: Include both if you know them. Leave this blank if you don’t manage the server.
+      placeholder: Loader 0.20.1, Fabric API 0.170.0+26.4.1
+  - type: input
+    id: other
+    attributes:
+      label: What changed between the two setups?
+      description: List the other mod, Minecraft patch or server software and its version if known.
+      placeholder: I enabled a second mod that changes the player list.
     validations:
       required: true
   - type: textarea
-    id: setup
+    id: comparison
     attributes:
-      label: Setup details
-      description: Include Fabric Loader/API versions, server type, other mods, data packs, resource packs, and launcher if relevant.
-    validations:
-      required: true
-  - type: textarea
-    id: behavior
-    attributes:
-      label: What happened?
-      description: Describe what works or fails.
+      label: What worked before, and what happens now?
+      description: Describe how to reproduce the difference. If you cannot compare safely, tell us what you observed.
+      placeholder: The labels appear in Tab until I enable the other mod. I still see travel messages in both setups.
     validations:
       required: true
   - type: textarea
     id: logs
     attributes:
-      label: Logs
+      label: Relevant error or log excerpt
+      description: Only share the lines around the problem. Remove tokens, addresses, names, coordinates and private chat.
       render: text
-  - type: checkboxes
-    id: checks
-    attributes:
-      label: Checklist
-      options:
-        - label: I tested Minecraft Java Edition 26.1.2 or newer.
-          required: true
-        - label: I understand compatibility is only claimed after maintainer verification.
-          required: true

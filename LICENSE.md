@@ -23,4 +23,4 @@ Minecraft, Mojang, Microsoft, Fabric, Modrinth, and third-party components remai
 
 Issue comments and contributions are handled under [CONTRIBUTING.md](CONTRIBUTING.md).
 
-License, takedown, and permission contact: haryo.assyafah@gmail.com.
+License, takedown, and permission contact: modrinth@bearaujus.com.

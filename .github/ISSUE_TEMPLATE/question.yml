@@ -1,19 +1,35 @@
-name: Question
-description: Ask a support question that is not a bug report.
-title: "[Question]: "
+name: Ask a question
+description: Get help with installation, settings or how a feature works.
 labels: ["question", "needs-triage"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        **Example title** · Do my friends need Player Dimensions to see labels in Tab?
+
+        This is public. Keep personal details, private coordinates and tokens out of your report. [Report security issues privately](https://github.com/bearaujus-dungeon/minecraft-addons/blob/main/SECURITY.md).
+  - type: dropdown
+    id: mod
+    attributes:
+      label: Which mod?
+      options:
+        - Player Dimensions
+        - Death Coordinates
+        - Multiplayer Sleep
+        - Sleep Progress
+        - Not sure or more than one mod
+    validations:
+      required: true
   - type: textarea
     id: question
     attributes:
-      label: Question
-      description: Please include addon name, version, and Minecraft version if relevant.
+      label: What would you like help with?
+      description: If it’s about setup, tell us whether you play solo, host or join. Mention what you have tried.
+      placeholder: I host a LAN world. I see the labels, but my friend does not. Which setting should I check?
     validations:
       required: true
-  - type: checkboxes
-    id: checks
+  - type: input
+    id: versions
     attributes:
-      label: Checklist
-      options:
-        - label: I checked the README, SUPPORT.md, and existing issues.
-          required: true
+      label: Minecraft and mod versions, if known
+      placeholder: Minecraft 26.4, Player Dimensions 1.0.0+26.4

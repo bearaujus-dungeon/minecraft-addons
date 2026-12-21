@@ -1,51 +1,42 @@
-# Support
+# Get help with a Minecraft mod
 
-Use GitHub Issues in this repository for public support.
+[Report a bug](https://github.com/bearaujus-dungeon/minecraft-addons/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/bearaujus-dungeon/minecraft-addons/issues/new?template=feature_request.yml) · [Ask a question](https://github.com/bearaujus-dungeon/minecraft-addons/issues/new?template=question.yml) · [Report a conflict](https://github.com/bearaujus-dungeon/minecraft-addons/issues/new?template=compatibility_report.yml)
 
-Official issue tracker: https://github.com/bearaujus-dungeon/minecraft-addons
-General contact: haryo.assyafah@gmail.com
+## Find your versions
 
-## Before Opening An Issue
+| What we need | Where to look | Example |
+| --- | --- | --- |
+| Minecraft Java Edition | The title screen or the game version in your launcher | `26.4.1` |
+| Bearaujus mod | The name of the file in your mods folder, or its entry in Mod Menu | `1.0.0+26.4` |
+| Fabric Loader | The Fabric installation in your launcher or the first lines of the game log | `0.20.1` |
+| Fabric API | The Fabric API file in your mods folder | `0.170.0+26.4.1` |
 
-Check:
+If you joined a server, share what you can see on your computer. Write **unknown** for details only the host can check. If you cannot launch the game, say where it stopped.
 
-- you are using Minecraft Java Edition `26.1.2` or newer
-- you downloaded the addon from an official source
-- you are using the correct addon version for your Minecraft version
-- required dependencies are installed
-- the issue still happens with the smallest reasonable mod/data pack set
+### Why does my file say 26.4 when I play 26.4.1?
 
-## Include These Details
+The same mod file covers the **26.4.x** family. Fabric API must match your exact game version. Please report the full Minecraft version anyway. It helps us reproduce a problem that may affect just one patch.
 
-- addon name and version
-- addon type: Fabric mod or data pack
-- Minecraft version
-- Fabric Loader and Fabric API version, if reporting a Fabric mod
-- client/server environment
-- operating system
-- relevant logs or crash report
-- reproduction steps
-- expected result
-- actual result
+[Check the tested versions and requirements](https://minecraft.bearaujus.com/mods) · [Identify an older mod name](PROJECTS.md)
 
-## Privacy
+## Describe the problem
 
-Do not post:
+Use a short title that names the mod and the symptom. For example, **Sleep Progress still shows two sleepers after a player gets up**.
 
-- access tokens
-- session IDs
-- private server addresses
-- personal information
-- paid/private build files
-- copied proprietary assets
+1. Tell us whether you play solo, host a world or join another server.
+2. Give the shortest steps that show the problem. Explain what you expected and what actually happened.
+3. If another mod seems involved, include its name and version. If possible, compare with and without it in a separate test world. Don’t risk your main save.
 
-If a log contains private information, redact it before uploading.
+A crash report is optional. You don’t need a log or a test world to [ask a question](https://github.com/bearaujus-dungeon/minecraft-addons/issues/new?template=question.yml) or [suggest a feature](https://github.com/bearaujus-dungeon/minecraft-addons/issues/new?template=feature_request.yml).
 
-## Unsupported Requests
+## Share a safe log excerpt
 
-These are normally closed:
+Look in the affected game profile or server folder for `logs/latest.log` or a file under `crash-reports/`. Copy only the relevant lines around the error. Check screenshots too.
 
-- support for Minecraft versions below `26.1.2`
-- requests for Forge, NeoForge, Quilt, Spigot, Paper, or Bukkit support before those platforms are announced
-- bug reports from reuploaded or modified addon builds
-- requests to redistribute, mirror, or sell addon files without a permission request
+Remove names, account details, private chat, server addresses, coordinates, tokens, session IDs and local file paths that show your real name. Never attach a world, full configuration folder, private build or mod file. [Use private contact for security reports](SECURITY.md).
+
+## Follow up
+
+[Search open and closed issues](https://github.com/bearaujus-dungeon/minecraft-addons/issues?q=is%3Aissue). Add new evidence to the matching report. If someone asks for more information, reply in the same thread so the steps and results stay together.
+
+For permissions or a private request, email [modrinth@bearaujus.com](mailto:modrinth@bearaujus.com). [See what to include](CONTACT.md).

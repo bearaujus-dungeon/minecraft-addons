@@ -1,38 +1,17 @@
-# Security Policy
+# Report a security or privacy problem privately
 
-## Supported Versions
+Email **[modrinth@bearaujus.com](mailto:modrinth@bearaujus.com)** with the subject **Minecraft security report**. Please don’t open a public issue or pull request for a suspected vulnerability.
 
-Security reports are accepted only for currently published Bearaujus addon versions and supported Minecraft versions.
+In your first message, include the mod name, its version, the Minecraft version and a short description of the impact. Say whether this happened on a client, server or both. We can arrange a private follow-up for sensitive details.
 
-Minimum supported Minecraft version: `26.1.2`.
+Do not include passwords, account tokens, real coordinates, server addresses, private logs, world files or exploit code in the first message.
 
-## Reporting A Vulnerability
+## What to report
 
-Do not publicly disclose exploit details in an issue.
+Examples include a player bypassing server permissions, unintended disclosure of private information or a player causing other clients or the server to crash.
 
-Preferred flow:
+Reports cover published Bearaujus mods on supported Minecraft versions. For problems in Minecraft itself, a launcher, Fabric or another mod, contact that project’s maintainer.
 
-1. Use GitHub private vulnerability reporting if it is enabled for this repository.
-2. If private reporting is not enabled, open a minimal issue using the "Security contact request" template.
-3. Do not include exploit steps, private logs, tokens, server addresses, or proof-of-concept files in a public issue.
+## Unsure whether a setting is working as intended?
 
-The maintainer will provide a private contact path when available.
-
-For initial contact, email haryo.assyafah@gmail.com with a brief safe summary.
-
-## Scope
-
-In scope:
-
-- remote code execution risks caused by an addon
-- malicious file write/read behavior caused by an addon
-- privilege bypass in addon commands or networking
-- crashes or denial-of-service that can be triggered by normal players
-- private data leakage caused by an addon
-
-Out of scope:
-
-- vulnerabilities in Minecraft, Java, Fabric, Modrinth, launchers, or unrelated third-party mods
-- reports for modified or reuploaded builds
-- social engineering
-- issues requiring unsupported Minecraft versions
+[Check the Death Coordinates sharing rules](PROJECTS.md#death-coordinates). If private information may have been exposed, use the email above. For ordinary setup questions without sensitive details, [ask for help](https://github.com/bearaujus-dungeon/minecraft-addons/issues/new?template=question.yml).

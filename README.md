@@ -1,45 +1,34 @@
-# Bearaujus Minecraft Addons
+# Bearaujus Minecraft support
 
-Public support repository for Minecraft Java Edition mods and data packs created by `bearaujus`.
+**[Report a bug](https://github.com/bearaujus-dungeon/minecraft-addons/issues/new?template=bug_report.yml)** · **[Request a feature](https://github.com/bearaujus-dungeon/minecraft-addons/issues/new?template=feature_request.yml)** · **[Ask a question](https://github.com/bearaujus-dungeon/minecraft-addons/issues/new?template=question.yml)**
 
-This repository is for:
+Something broken in your world? Have an idea that would make playing with friends easier? Pick a form above. If two mods only break when used together, [report a compatibility problem](https://github.com/bearaujus-dungeon/minecraft-addons/issues/new?template=compatibility_report.yml).
 
-- bug reports
-- compatibility reports
-- feature requests
-- questions about supported versions and environments
-- reupload, modpack, server, and license permission requests
-- links to official Modrinth projects when they are published
+[Search existing issues](https://github.com/bearaujus-dungeon/minecraft-addons/issues?q=is%3Aissue) first. If someone has already suggested your idea, add a 👍 to their post. If you can reproduce a bug, add your versions and steps to that thread.
 
-This repository is not the source-code repository for the addons. Do not upload addon source code, private builds, leaked files, copied assets, or third-party content here.
+## Which mod is involved?
 
-## Support Policy
+| Mod and settings | What you see in game | Find reports |
+| :--- | :--- | :--- |
+| <img src="https://minecraft.bearaujus.com/mods/dimension-notifier/icon.png" width="24" height="24" alt=""> [Player Dimensions](https://minecraft.bearaujus.com/mods/dimension-notifier) | Tab labels or travel alerts | [Search issues](https://github.com/bearaujus-dungeon/minecraft-addons/issues?q=is%3Aissue+%22Player%20Dimensions%22) |
+| <img src="https://minecraft.bearaujus.com/mods/death-respawn-notifier/icon.png" width="24" height="24" alt=""> [Death Coordinates](https://minecraft.bearaujus.com/mods/death-respawn-notifier) | Death screen or chat privacy | [Search issues](https://github.com/bearaujus-dungeon/minecraft-addons/issues?q=is%3Aissue+%22Death%20Coordinates%22) |
+| <img src="https://minecraft.bearaujus.com/mods/improved-sleep/icon.png" width="24" height="24" alt=""> [Multiplayer Sleep](https://minecraft.bearaujus.com/mods/improved-sleep) | Skipping the night or sleep rewards | [Search issues](https://github.com/bearaujus-dungeon/minecraft-addons/issues?q=is%3Aissue+%22Multiplayer%20Sleep%22) |
+| <img src="https://minecraft.bearaujus.com/mods/sleep-wake-up-notifier/icon.png" width="24" height="24" alt=""> [Sleep Progress](https://minecraft.bearaujus.com/mods/sleep-wake-up-notifier) | Sleeper count or morning messages | [Search issues](https://github.com/bearaujus-dungeon/minecraft-addons/issues?q=is%3Aissue+%22Sleep%20Progress%22) |
 
-- Minecraft edition: Java Edition
-- Minimum supported Minecraft version: `26.1.2`
-- Current addon families: Fabric mods and data packs
-- Unsupported versions: anything below `26.1.2`
-- Unsupported mod loaders/platforms for now: Forge, NeoForge, Quilt, Spigot, Paper, Bukkit
+**Unsure which sleep mod to pick?** If the night won’t skip, choose **Multiplayer Sleep**. If the count looks wrong, choose **Sleep Progress**. [Find an older mod name or check a setting](PROJECTS.md).
 
-Compatibility is handled per addon. When reporting an issue, always include the exact addon version, exact Minecraft version, loader/platform, and whether the issue happens on client, server, or both.
+## What makes a useful report?
 
-## Official Downloads
+- **Bug** — tell us what you did, what you expected and what happened instead. Include your exact Minecraft and mod versions and whether you play solo, host or join.
+- **Feature** — describe the problem in your own words. An example from your world helps. You don’t need to design a solution.
 
-Official downloads will be linked from [PROJECTS.md](PROJECTS.md) after the first public addon is released.
+[Find your versions](SUPPORT.md#find-your-versions) · [Troubleshoot a mod](PROJECTS.md) · [Browse feature requests](https://github.com/bearaujus-dungeon/minecraft-addons/issues?q=is%3Aissue+label%3Aenhancement)
 
-Do not download Bearaujus addon files from mirrors or reuploads unless a project page explicitly says that source is authorized.
+> [!IMPORTANT]
+> **Issues are public.** Remove server addresses, private coordinates, personal information and tokens from screenshots and logs. [Report a security problem privately](SECURITY.md).
 
-## Official Links
+## Other requests
 
-- Modrinth organization: https://modrinth.com/organization/bearaujus-dungeon
-- Modrinth user: https://modrinth.com/user/bearaujus
-- Issues and support: https://github.com/bearaujus-dungeon/minecraft-addons
-- Email: haryo.assyafah@gmail.com
+[Downloads and installation](https://minecraft.bearaujus.com/mods) · [Permissions and licensing](LICENSE.md) · [Contact](CONTACT.md) · [Contribute to the guides](CONTRIBUTING.md)
 
-## License
-
-Addon artifacts are distributed under the Bearaujus Proprietary License v1.0 unless a specific addon states otherwise.
-
-Users may play with official releases, run them on servers, and include them in modpacks by referencing official download sources. Reuploads, mirrors, modified builds, asset extraction, and resale are not allowed without written permission.
-
-See [LICENSE.md](LICENSE.md) for support-repository terms and addon license summary.
+For private requests, email [modrinth@bearaujus.com](mailto:modrinth@bearaujus.com).
