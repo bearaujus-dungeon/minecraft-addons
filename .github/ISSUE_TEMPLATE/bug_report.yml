@@ -1,104 +1,81 @@
-name: Bug report
-description: Report a reproducible bug in a Bearaujus addon.
-title: "[Bug]: "
+name: Report a bug
+description: Something went wrong in the game, on a server or during startup.
 labels: ["bug", "needs-triage"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for the report. Please include exact versions and reproduction steps.
-  - type: input
-    id: addon
-    attributes:
-      label: Addon name
-      placeholder: Example Addon
-    validations:
-      required: true
-  - type: input
-    id: addon_version
-    attributes:
-      label: Addon version
-      placeholder: 0.1.0
-    validations:
-      required: true
+        **Example title** · Sleep Progress still shows two sleepers after someone gets up
+
+        This is public. Keep personal details, private coordinates and tokens out of your report. [Report security issues privately](https://github.com/bearaujus-dungeon/minecraft-addons/blob/main/SECURITY.md).
   - type: dropdown
-    id: addon_type
+    id: mod
     attributes:
-      label: Addon type
+      label: Which mod?
       options:
-        - Fabric mod
-        - Data pack
-        - Not sure
-    validations:
-      required: true
-  - type: input
-    id: minecraft_version
-    attributes:
-      label: Minecraft Java version
-      placeholder: 26.1.2
+        - Player Dimensions
+        - Death Coordinates
+        - Multiplayer Sleep
+        - Sleep Progress
+        - Not sure or more than one mod
     validations:
       required: true
   - type: dropdown
     id: environment
     attributes:
-      label: Environment
+      label: Where does it happen?
       options:
-        - Client-side
-        - Server-side
-        - Client and server
-        - Singleplayer integrated server
-        - Not sure
+        - Playing solo
+        - Hosting a LAN world
+        - Running a dedicated server
+        - Joining a server or LAN world
+        - Starting Minecraft or unsure
     validations:
       required: true
   - type: input
-    id: loader
+    id: versions
     attributes:
-      label: Loader/platform version
-      description: For Fabric mods, include Fabric Loader and Fabric API versions. For data packs, write "data pack".
-      placeholder: Fabric Loader 0.19.2, Fabric API 0.149.1+26.1.2
+      label: Minecraft and mod versions
+      description: Give the exact versions you can see. Write unknown for anything you cannot check.
+      placeholder: Minecraft 26.4.1, Sleep Progress 1.0.0+26.4
     validations:
       required: true
+  - type: input
+    id: fabric
+    attributes:
+      label: Fabric Loader and Fabric API versions
+      description: Include both if you know them. Leave this blank if you don’t manage the server.
+      placeholder: Loader 0.20.1, Fabric API 0.170.0+26.4.1
   - type: textarea
     id: steps
     attributes:
-      label: Steps to reproduce
+      label: How can we reproduce it?
+      description: Start with the last thing that worked. Mention any settings you changed.
       placeholder: |
-        1. Install ...
-        2. Run ...
-        3. Observe ...
+        1. Join a world with two friends.
+        2. Have two players get into bed.
+        3. Have one of them leave the bed.
     validations:
       required: true
   - type: textarea
-    id: expected
+    id: result
     attributes:
-      label: Expected result
+      label: What happened, and what did you expect?
+      placeholder: The count stayed at 2/3. I expected it to go back to 1/3.
     validations:
       required: true
   - type: textarea
-    id: actual
+    id: other_mods
     attributes:
-      label: Actual result
-    validations:
-      required: true
+      label: Other mods that might be involved
+      description: Add names and versions if relevant. You can also describe a recent change to your setup.
   - type: textarea
     id: logs
     attributes:
-      label: Logs or crash report
-      description: Paste relevant logs or attach a file. Redact tokens, server addresses, and personal information.
+      label: Relevant error or log excerpt
+      description: Only share the lines around the problem. Remove tokens, addresses, names, coordinates and private chat.
       render: text
-  - type: textarea
-    id: other_addons
+  - type: markdown
     attributes:
-      label: Other mods/data packs installed
-      description: Include versions if possible.
-  - type: checkboxes
-    id: checks
-    attributes:
-      label: Checklist
-      options:
-        - label: I am using Minecraft Java Edition 26.1.2 or newer.
-          required: true
-        - label: I downloaded the addon from an official source.
-          required: true
-        - label: I checked that this is not already reported.
-          required: true
+      value: |
+        [Where do I find my versions and logs?](https://github.com/bearaujus-dungeon/minecraft-addons/blob/main/SUPPORT.md)

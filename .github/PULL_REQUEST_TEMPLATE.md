@@ -1,18 +1,11 @@
-# Pull Request
+## What does this help someone do?
 
-This repository is for public support documentation and issue tracking only.
+Describe the support question, incorrect link or reporting problem this change addresses.
 
-Accepted pull requests are limited to:
+## How did you check it?
 
-- typo fixes
-- support documentation improvements
-- issue template improvements
-- project link updates approved by `bearaujus`
+- [ ] I checked the affected links or previewed the changed form.
+- [ ] This change only affects public guides or issue forms.
+- [ ] I removed personal details and only included material I have permission to share.
 
-Do not submit addon source code, private builds, copied assets, decompiled code, or generated artifacts.
-
-## Checklist
-
-- [ ] This PR changes only public support-repository files.
-- [ ] I own or have permission to submit all content in this PR.
-- [ ] This PR does not include addon source code or private artifacts.
+For changes to gameplay, [suggest a feature](https://github.com/bearaujus-dungeon/minecraft-addons/issues/new?template=feature_request.yml). Please keep mod source, jars and private files out of this repository.

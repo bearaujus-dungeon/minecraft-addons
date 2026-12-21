@@ -1,11 +1,14 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Support policy
-    url: https://github.com/bearaujus-dungeon/minecraft-addons/blob/main/SUPPORT.md
-    about: Read this before opening an issue.
-  - name: Project list
+  - name: Report a security or privacy problem privately
+    url: https://github.com/bearaujus-dungeon/minecraft-addons/blob/main/SECURITY.md
+    about: Contact the maintainer without posting sensitive information in public.
+  - name: Check a setting or find a previous mod name
     url: https://github.com/bearaujus-dungeon/minecraft-addons/blob/main/PROJECTS.md
-    about: Find official project links after public release.
-  - name: Contact
+    about: Check Tab labels, death locations, sleep rules and the sleeper count.
+  - name: Get permission or request a takedown
     url: https://github.com/bearaujus-dungeon/minecraft-addons/blob/main/CONTACT.md
-    about: Official contact points for support, license, and permission requests.
+    about: Send licensing and distribution requests privately.
+  - name: Install or upgrade a mod
+    url: https://minecraft.bearaujus.com/mods
+    about: Check Minecraft and Fabric requirements and get official downloads.

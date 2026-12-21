@@ -1,50 +1,36 @@
-name: Feature request
-description: Suggest a new feature or improvement.
-title: "[Feature]: "
+name: Request a feature
+description: Suggest an improvement to a mod or share an idea for a new one.
 labels: ["enhancement", "needs-triage"]
 body:
-  - type: input
-    id: addon
+  - type: markdown
     attributes:
-      label: Addon name
-      description: Use "new addon idea" if this is not for an existing addon.
-      placeholder: Example Addon
-    validations:
-      required: true
+      value: |
+        **Example title** · Let me choose how long the sleep counter stays visible
+
+        This is public. Keep personal details, private coordinates and tokens out of your report. [Report security issues privately](https://github.com/bearaujus-dungeon/minecraft-addons/blob/main/SECURITY.md).
   - type: dropdown
-    id: addon_type
+    id: mod
     attributes:
-      label: Best fit
+      label: Which mod?
       options:
-        - Fabric mod
-        - Data pack
-        - Not sure
+        - Player Dimensions
+        - Death Coordinates
+        - Multiplayer Sleep
+        - Sleep Progress
+        - A new mod or an idea for multiple mods
     validations:
       required: true
   - type: textarea
-    id: problem
+    id: goal
     attributes:
-      label: Problem or goal
-      description: What player/server need does this solve?
+      label: What would you like to do?
+      description: Tell us when you would use this and what gets in your way today. An example from your world is enough.
+      placeholder: When several people get into bed at once, the counter disappears before I can read it.
     validations:
       required: true
   - type: textarea
-    id: solution
+    id: idea
     attributes:
-      label: Suggested behavior
-      description: Describe what should happen in-game.
-    validations:
-      required: true
-  - type: textarea
-    id: alternatives
-    attributes:
-      label: Alternatives considered
-  - type: checkboxes
-    id: checks
-    attributes:
-      label: Checklist
-      options:
-        - label: This request targets Minecraft Java Edition 26.1.2 or newer.
-          required: true
-        - label: This request does not require unsupported loaders/platforms unless stated as future support.
-          required: true
+      label: How would you like it to work?
+      description: If you have an idea, describe what the player or host would see. You can leave this blank.
+      placeholder: A setting to keep the last count on screen a little longer would help.
